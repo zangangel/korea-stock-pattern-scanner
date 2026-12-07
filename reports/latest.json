@@ -1,55 +1,10 @@
 {
-  "as_of": "20261202",
+  "as_of": "20261203",
   "strategy": "상한가 이후 음봉-양봉-음봉",
   "criteria": [
     "상한가 당일 종가가 전일 종가 대비 29.5% 이상 상승",
     "이후 3거래일이 음봉, 양봉, 음봉 순서",
     "세 거래일 모두 상한가 당일 종가보다 높게 마감"
   ],
-  "matches": [
-    {
-      "ticker": "129920",
-      "name": "대성하이텍",
-      "market": "KOSDAQ",
-      "limit_date": "20261127",
-      "signal_date": "20261202",
-      "limit_close": 7950,
-      "signal_close": 9720,
-      "gap_pct": 22.26,
-      "volume": 863830
-    },
-    {
-      "ticker": "439960",
-      "name": "코스모로보틱스",
-      "market": "KOSDAQ",
-      "limit_date": "20261127",
-      "signal_date": "20261202",
-      "limit_close": 5720,
-      "signal_close": 6190,
-      "gap_pct": 8.22,
-      "volume": 2045595
-    },
-    {
-      "ticker": "317830",
-      "name": "에스피시스템스",
-      "market": "KOSDAQ",
-      "limit_date": "20261127",
-      "signal_date": "20261202",
-      "limit_close": 4580,
-      "signal_close": 4895,
-      "gap_pct": 6.88,
-      "volume": 92927
-    },
-    {
-      "ticker": "466100",
-      "name": "클로봇",
-      "market": "KOSDAQ",
-      "limit_date": "20261127",
-      "signal_date": "20261202",
-      "limit_close": 23650,
-      "signal_close": 24900,
-      "gap_pct": 5.29,
-      "volume": 689724
-    }
-  ]
+  "matches": []
 }
